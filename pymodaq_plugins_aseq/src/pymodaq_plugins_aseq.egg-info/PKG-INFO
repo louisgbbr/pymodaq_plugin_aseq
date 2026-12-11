@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: pymodaq_plugins_aseq
+Version: 0.1.0
+Summary: PyMoDAQ plugin for the ASEQ LR1 spectrometer
+Requires-Python: >=3.8
+Requires-Dist: pymodaq>=4.0.0
+Requires-Dist: numpy

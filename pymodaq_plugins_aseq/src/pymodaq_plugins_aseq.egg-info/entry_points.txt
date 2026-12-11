@@ -1,0 +1,2 @@
+[pymodaq.plugins]
+aseq = pymodaq_plugins_aseq
